@@ -177,7 +177,8 @@ Restart the FastAPI server; SQLAlchemy will connect to PostgreSQL and create the
 
 ## Screenshots Section
 
-*(Add screenshots after launching locally)*
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/ef7cc8a3-e8f9-4712-816e-3cdc1088a4d8" />
+
 - Overview Dashboard — 6 KPI cards, rose/plum Recharts suite, topics & alerts
 - Brand Mentions — search, filters, pagination, CSV import & detail modal
 - Sentiment Analysis — TextBlob distribution, polarity histogram & live tester
